@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="bibmod"
+version="${mod_version}"
+displayName="Bib Companion"
+description='''
+Маленький чиби-помощник Биб, который танцует, делает сальто и возвращает вещи после смерти!
+'''
+
+[[dependencies.bibmod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.bibmod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
